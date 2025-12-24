@@ -1,0 +1,155 @@
+body{
+background-image: linear-gradient( to right,hsl(325, 32%, 53%),purple,blue);
+background-repeat: no-repeat;
+background-size: cover;
+height: 910px;
+
+}
+.navbar{
+display:flex;
+margin-left: 220px;
+word-spacing:10px ;
+
+}
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    margin-top: 45px;
+    font-size: 18px;
+}
+#logo{
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 40px;
+}
+li{
+    margin-left: 250px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+  }
+    
+.sign{
+margin-left: 100px;
+
+}
+.sign1{
+margin-left: 300px;
+
+}
+#nav-btn {
+
+ border: 1px solid white;
+    background-color: transparent;
+    padding: 8px 18px 8px 18px;
+    color: white;
+    font-size: 18px;
+    border-radius:7px;
+    margin-top: -17px;
+    text-align: center;
+}
+img{
+
+margin-right:700px ;
+    margin-top:500px;
+    width: 800px; 
+    height: 900px;
+    text-align: left;
+
+}
+ 
+
+#head{
+color: red;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 46px;
+letter-spacing: 4px;
+ text-transform: uppercase;
+padding-bottom:10px;
+text-align: center;
+word-spacing: 60px;
+margin-top: -680px;
+margin-left: 900px;
+font-weight: bold;
+}
+.head1{
+color: palevioletred;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 46px;
+letter-spacing: 40px;
+ text-transform: uppercase;
+padding-bottom: 10PX;
+word-spacing: 80px;
+text-align: center;
+margin-bottom: 300px;
+margin-left: 900px;
+font-weight: bold;
+
+
+}
+#one{
+
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 23px;
+text-align: center;
+margin-top:-230px;
+margin-left: 900px;
+
+
+}
+#two{
+
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 23px;
+text-align: left;
+margin-top: 220px;
+white-space: pre-wrap;
+
+
+
+}
+#three{
+
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 23px;
+text-align: left;
+margin-top: 220px;
+white-space: pre-wrap;
+
+
+
+}
+
+img{
+    margin-top: -100px;
+    width: 900px; 
+    height: 600px;
+    text-align: left;
+}
+#join{
+background-color:yellow;
+padding:20px 35px 20px 35px ;
+color: purple;
+font-size: 18px;
+border: none;
+border-radius: 5px;
+text-align: center;
+margin-top: 25px;
+margin-left: 900px;
+
+}
+
+
+.section{
+    margin-top: 200px;
+    margin-left: 110px;
+}
+
+
+hr{
+ margin-left: 1260px;
+ 
+}
